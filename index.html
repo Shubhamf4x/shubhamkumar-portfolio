@@ -1,320 +1,729 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Shubham Kumar — Software Engineer &amp; Flutter Developer</title>
-  <meta name="description" content="Portfolio of Shubham Kumar — Flutter Developer and Software Engineer based in Patna, India. Cross-platform mobile apps built with Flutter, Dart and Firebase." />
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' fill='%230f0e0c'/><text x='32' y='43' font-family='Georgia,serif' font-size='26' fill='%23ece9e2' text-anchor='middle'>SK</text></svg>" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..600&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=3" />
-</head>
-<body id="top">
-  <div class="preloader">
-    <span class="pre-name">S.K<sup>©</sup></span>
-    <span class="pre-bar"><i></i></span>
-    <span class="pre-count mono">0</span>
-  </div>
-  <div class="progress" aria-hidden="true"></div>
-  <div class="grain" aria-hidden="true"></div>
-  <div class="glow" aria-hidden="true"></div>
-
-  <header class="site-header">
-    <a href="#top" class="brand magnetic">S.K<sup>©</sup></a>
-    <nav class="site-nav" aria-label="Primary">
-      <a href="#about">About</a>
-      <a href="#experience">Experience</a>
-      <a href="#work">Work</a>
-      <a href="#skills">Skills</a>
-      <a href="#contact">Contact</a>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Shubham Kumar — Software Developer</title>
+    <meta
+      name="description"
+      content="Shubham Kumar, software developer in Patna, India. Explore Flutter apps, offline AI tools and web projects, including PocketCode, Dex, Nudgr and Auvia."
+    />
+    <link rel="preload" as="font" href="assets/headline.woff2" type="font/woff2" crossorigin />
+    <link
+      rel="preload"
+      as="font"
+      href="assets/instrument-serif.woff2"
+      type="font/woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      as="font"
+      href="assets/hanken-grotesk.woff2"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="preload" as="font" href="assets/mono.woff2" type="font/woff2" crossorigin />
+    <link rel="icon" href="assets/avatar.svg" />
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="main.js"></script>
+    <link rel="stylesheet" href="effects.css" />
+    <script defer src="effects.js"></script>
+  </head>
+  <body id="top">
+    <canvas id="sky" aria-hidden="true"></canvas>
+    <div class="blinds" aria-hidden="true"></div>
+    <button id="cord" aria-pressed="true" aria-label="Toggle sky"><b class="weather"></b></button>
+    <nav aria-label="Sections">
+      <a href="#now">Now</a><a href="#work">Work</a><a href="#experience">Experience</a
+      ><a href="#me">Me</a>
     </nav>
-    <a href="#contact" class="status"><span class="dot" aria-hidden="true"></span>Available for work</a>
-    <button class="menu-btn mono" aria-expanded="false" aria-controls="menu">Menu</button>
-  </header>
-
-  <div class="menu-overlay" id="menu" aria-hidden="true">
-    <div class="menu-top">
-      <span class="brand">S.K<sup>©</sup></span>
-      <button class="menu-btn mono close-btn" aria-label="Close menu">Close</button>
-    </div>
-    <nav class="menu-nav" aria-label="Mobile">
-      <a href="#about"><span class="mono">01</span>About</a>
-      <a href="#experience"><span class="mono">02</span>Experience</a>
-      <a href="#work"><span class="mono">03</span>Work</a>
-      <a href="#skills"><span class="mono">04</span>Skills</a>
-      <a href="#contact"><span class="mono">05</span>Contact</a>
-    </nav>
-    <div class="menu-foot mono">
-      <a href="mailto:sk9835304@gmail.com">sk9835304@gmail.com</a>
-      <span>Patna, India</span>
-    </div>
-  </div>
-
-  <main>
-    <section class="hero container" aria-label="Intro">
-      <div class="hero-topline mono">
-        <span class="reveal-load d1">Portfolio © 2026</span>
-        <span class="reveal-load d2">Flutter Developer</span>
-        <span class="reveal-load d3">Patna, IN — 25.59°N / 85.13°E</span>
-      </div>
-      <div class="star3d" aria-hidden="true"><i></i><i></i><i></i></div>
-      <h1 class="hero-name" aria-label="Shubham Kumar">
-        <span class="name-tilt">
-          <span class="line"><span class="line-inner">Shubham</span></span>
-          <span class="line"><span class="line-inner">Kumar</span></span>
-        </span>
-      </h1>
-      <div class="hero-foot">
-        <p class="hero-desc reveal-load d4">Software engineer crafting cross-platform mobile experiences with Flutter, Dart &amp; Firebase — built for speed, clarity and offline resilience.</p>
-        <div class="hero-foot-right reveal-load d5">
-          <span class="mono">Software Engineer — B.Tech CSE</span>
-          <a class="hero-cta mono magnetic" href="#work">Selected work <span aria-hidden="true">↓</span></a>
+    <header>
+      <a href="#top" class="brand"
+        ><img src="assets/avatar.svg" alt="" width="38" height="38" />Shubham Kumar</a
+      >
+      <a href="mailto:sk9835304@gmail.com">Email</a
+      ><a target="_blank" rel="noopener" href="https://github.com/Shubhamf4x">GitHub ↗</a
+      ><a target="_blank" rel="noopener" href="Shubham-Kumar-Resume.pdf">Resume</a>
+    </header>
+    <main>
+      <div class="intro">
+        <div class="hello">
+          <i data-icon="hands"></i><span id="greeting">Namaste</span> from Patna
         </div>
+        <h1>
+          I’m <span class="name" tabindex="0">Shubham</span>, a software developer. I build
+          <em>mobile apps,</em> websites, and <em>AI tools</em>
+          <span class="ending">that work <em>offline.</em></span>
+        </h1>
+        <p>
+          I lead development of the mobile app and website at
+          <span class="measure">Vikassheel Insaan Party.<small>JAN 2026 – NOW</small></span>
+        </p>
+        <p>
+          I work with Flutter, Python, and Firebase. My open-source projects explore how to give
+          people more control over their data.
+        </p>
+        <ul class="tags" aria-label="Core skills">
+          <li><img width="16" height="16" alt="" src="assets/skills/flutter.svg" />Flutter</li>
+          <li><img width="16" height="16" alt="" src="assets/skills/dart.svg" />Dart</li>
+          <li><img width="16" height="16" alt="" src="assets/skills/python.svg" />Python</li>
+          <li>
+            <img width="16" height="16" alt="" src="assets/skills/firebase.svg" />Firebase Auth
+          </li>
+          <li><img width="16" height="16" alt="" src="assets/skills/cpu.svg" />Local LLMs</li>
+          <li><img width="16" height="16" alt="" src="assets/skills/unplug.svg" />REST APIs</li>
+          <li><img width="16" height="16" alt="" src="assets/skills/scan-eye.svg" />AI vision</li>
+          <li><img width="16" height="16" alt="" src="assets/skills/database.svg" />SQL</li>
+        </ul>
+        <details class="more-skills">
+          <summary><span>Show all 49 skills</span><span>Show fewer skills</span></summary>
+          <ul aria-label="Additional skills">
+            <li>
+              <img
+                loading="lazy"
+                decoding="async"
+                width="16"
+                height="16"
+                alt=""
+                src="assets/skills/test-tube.svg"
+              />Unit testing
+            </li>
+            <li>
+              <img
+                loading="lazy"
+                decoding="async"
+                width="16"
+                height="16"
+                alt=""
+                src="assets/skills/android.svg"
+              />Android
+            </li>
+            <li>
+              <img
+                loading="lazy"
+                decoding="async"
+                width="16"
+                height="16"
+                alt=""
+                src="assets/skills/apple.svg"
+              />iOS
+            </li>
+            <li>
+              <img
+                loading="lazy"
+                decoding="async"
+                width="16"
+                height="16"
+                alt=""
+                src="assets/skills/globe.svg"
+              />Flutter Web
+            </li>
+            <li>
+              <img
+                loading="lazy"
+                decoding="async"
+                width="16"
+                height="16"
+                alt=""
+                src="assets/skills/panels-top-left.svg"
+              />Responsive UI
+            </li>
+            <li>
+              <img
+                loading="lazy"
+                decoding="async"
+                width="16"
+                height="16"
+                alt=""
+                src="assets/skills/workflow.svg"
+              />BLoC
+            </li>
+            <li>
+              <img
+                loading="lazy"
+                decoding="async"
+                width="16"
+                height="16"
+                alt=""
+                src="assets/skills/layers.svg"
+              />Provider
+            </li>
+            <li>
+              <img
+                loading="lazy"
+                decoding="async"
+                width="16"
+                height="16"
+                alt=""
+                src="assets/skills/bluetooth.svg"
+              />Bluetooth LE
+            </li>
+            <li>
+              <img
+                loading="lazy"
+                decoding="async"
+                width="16"
+                height="16"
+                alt=""
+                src="assets/skills/brain-circuit.svg"
+              />OpenAI API
+            </li>
+            <li>
+              <img
+                loading="lazy"
+                decoding="async"
+                width="16"
+                height="16"
+                alt=""
+                src="assets/skills/bot.svg"
+              />Anthropic API
+            </li>
+            <li>
+              <img
+                loading="lazy"
+                decoding="async"
+                width="16"
+                height="16"
+                alt=""
+                src="assets/skills/mic.svg"
+              />Speech recognition
+            </li>
+            <li>
+              <img
+                loading="lazy"
+                decoding="async"
+                width="16"
+                height="16"
+                alt=""
+                src="assets/skills/audio-lines.svg"
+              />Voice commands
+            </li>
+            <li>
+              <img
+                loading="lazy"
+                decoding="async"
+                width="16"
+                height="16"
+                alt=""
+                src="assets/skills/monitor-cog.svg"
+              />Desktop automation
+            </li>
+            <li>
+              <img
+                loading="lazy"
+                decoding="async"
+                width="16"
+                height="16"
+                alt=""
+                src="assets/skills/claude.svg"
+              />Claude Code
+            </li>
+            <li>
+              <img
+                loading="lazy"
+                decoding="async"
+                width="16"
+                height="16"
+                alt=""
+                src="assets/skills/html5.svg"
+              />HTML
+            </li>
+            <li>
+              <img
+                loading="lazy"
+                decoding="async"
+                width="16"
+                height="16"
+                alt=""
+                src="assets/skills/css3.svg"
+              />CSS
+            </li>
+            <li>
+              <img
+                loading="lazy"
+                decoding="async"
+                width="16"
+                height="16"
+                alt=""
+                src="assets/skills/server.svg"
+              />Cloud Firestore
+            </li>
+            <li>
+              <img
+                loading="lazy"
+                decoding="async"
+                width="16"
+                height="16"
+                alt=""
+                src="assets/skills/mysql.svg"
+              />MySQL
+            </li>
+            <li>
+              <img
+                loading="lazy"
+                decoding="async"
+                width="16"
+                height="16"
+                alt=""
+                src="assets/skills/sqlite.svg"
+              />SQLite
+            </li>
+            <li>
+              <img
+                loading="lazy"
+                decoding="async"
+                width="16"
+                height="16"
+                alt=""
+                src="assets/skills/hard-drive.svg"
+              />Offline storage
+            </li>
+            <li>
+              <img
+                loading="lazy"
+                decoding="async"
+                width="16"
+                height="16"
+                alt=""
+                src="assets/skills/refresh-cw.svg"
+              />Real-time sync
+            </li>
+            <li>
+              <img
+                loading="lazy"
+                decoding="async"
+                width="16"
+                height="16"
+                alt=""
+                src="assets/skills/shield-check.svg"
+              />Firestore rules
+            </li>
+            <li>
+              <img
+                loading="lazy"
+                decoding="async"
+                width="16"
+                height="16"
+                alt=""
+                src="assets/skills/shield.svg"
+              />Cloud Storage rules
+            </li>
+            <li>
+              <img
+                loading="lazy"
+                decoding="async"
+                width="16"
+                height="16"
+                alt=""
+                src="assets/skills/fingerprint.svg"
+              />Biometric app lock
+            </li>
+            <li>
+              <img
+                loading="lazy"
+                decoding="async"
+                width="16"
+                height="16"
+                alt=""
+                src="assets/skills/key-round.svg"
+              />Encrypted key storage
+            </li>
+            <li>
+              <img
+                loading="lazy"
+                decoding="async"
+                width="16"
+                height="16"
+                alt=""
+                src="assets/skills/lock.svg"
+              />HTTPS enforcement
+            </li>
+            <li>
+              <img
+                loading="lazy"
+                decoding="async"
+                width="16"
+                height="16"
+                alt=""
+                src="assets/skills/binary.svg"
+              />Dart obfuscation
+            </li>
+            <li>
+              <img
+                loading="lazy"
+                decoding="async"
+                width="16"
+                height="16"
+                alt=""
+                src="assets/skills/app-window.svg"
+              />Widget testing
+            </li>
+            <li>
+              <img
+                loading="lazy"
+                decoding="async"
+                width="16"
+                height="16"
+                alt=""
+                src="assets/skills/shield-check.svg"
+              />Security rules testing
+            </li>
+            <li>
+              <img
+                loading="lazy"
+                decoding="async"
+                width="16"
+                height="16"
+                alt=""
+                src="assets/skills/bug.svg"
+              />Debugging
+            </li>
+            <li>
+              <img
+                loading="lazy"
+                decoding="async"
+                width="16"
+                height="16"
+                alt=""
+                src="assets/skills/gauge.svg"
+              />Performance tuning
+            </li>
+            <li>
+              <img
+                loading="lazy"
+                decoding="async"
+                width="16"
+                height="16"
+                alt=""
+                src="assets/skills/git.svg"
+              />Git
+            </li>
+            <li>
+              <img
+                loading="lazy"
+                decoding="async"
+                width="16"
+                height="16"
+                alt=""
+                src="assets/skills/github.svg"
+              />GitHub
+            </li>
+            <li>
+              <img
+                loading="lazy"
+                decoding="async"
+                width="16"
+                height="16"
+                alt=""
+                src="assets/skills/rocket.svg"
+              />Release management
+            </li>
+            <li>
+              <img
+                loading="lazy"
+                decoding="async"
+                width="16"
+                height="16"
+                alt=""
+                src="assets/skills/windows11.svg"
+              />Windows
+            </li>
+            <li>
+              <img
+                loading="lazy"
+                decoding="async"
+                width="16"
+                height="16"
+                alt=""
+                src="assets/skills/apple.svg"
+              />macOS
+            </li>
+            <li>
+              <img
+                loading="lazy"
+                decoding="async"
+                width="16"
+                height="16"
+                alt=""
+                src="assets/skills/linux.webp"
+              />Linux
+            </li>
+            <li>
+              <img
+                loading="lazy"
+                decoding="async"
+                width="16"
+                height="16"
+                alt=""
+                src="assets/skills/terminal.svg"
+              />Software diagnostics
+            </li>
+            <li>
+              <img
+                loading="lazy"
+                decoding="async"
+                width="16"
+                height="16"
+                alt=""
+                src="assets/skills/wrench.svg"
+              />Hardware diagnostics
+            </li>
+            <li>
+              <img
+                loading="lazy"
+                decoding="async"
+                width="16"
+                height="16"
+                alt=""
+                src="assets/skills/network.svg"
+              />Network troubleshooting
+            </li>
+            <li>
+              <img
+                loading="lazy"
+                decoding="async"
+                width="16"
+                height="16"
+                alt=""
+                src="assets/skills/book-open.svg"
+              />Technical documentation
+            </li>
+          </ul>
+        </details>
       </div>
-    </section>
-
-    <section id="about" class="section container">
-      <div class="section-head reveal">
-        <span class="sec-label mono"><span class="num">( 01 )</span> — About</span>
-        <span class="mono muted">Profile</span>
-      </div>
-      <p class="lead reveal">I build mobile products that feel effortless — <em>real-time</em>, offline-first and made to ship.</p>
-      <div class="about-grid">
-        <div class="about-copy" data-stagger>
-          <p class="reveal">Flutter Developer with hands-on experience designing and developing cross-platform mobile applications using Flutter, Dart, Firebase, REST APIs and BLoC. Experienced in building real-time communication systems, offline peer-to-peer applications, authentication workflows, cloud data synchronization and productivity-focused solutions.</p>
-          <p class="reveal">Alongside development, I bring professional experience in technical support — with a strong foundation in diagnosing and resolving software, hardware, operating-system and network issues across Windows, macOS and Linux environments.</p>
-        </div>
-        <dl class="facts reveal" data-tilt>
-          <div><dt class="mono">Location</dt><dd>Patna, Bihar — IN</dd></div>
-          <div><dt class="mono">Email</dt><dd><a href="mailto:sk9835304@gmail.com">sk9835304@gmail.com</a></dd></div>
-          <div><dt class="mono">GitHub</dt><dd><a href="https://github.com/Shubhamf4x" target="_blank" rel="noopener">Shubhamf4x</a></dd></div>
-          <div><dt class="mono">Phone</dt><dd><a href="tel:+919065893491">+91 90658 93491</a></dd></div>
-          <div><dt class="mono">Education</dt><dd>B.Tech — CSE, 2024</dd></div>
-          <div><dt class="mono">Status</dt><dd class="ok">Open to opportunities</dd></div>
+      <section id="now">
+        <h2><i data-icon="time"></i>Now</h2>
+        <dl>
+          <dt>Building</dt>
+          <dd>
+            I ship features for our mobile app and website together, so people see the same
+            information whichever platform they use.
+          </dd>
+          <dt>Maintaining</dt>
+          <dd>
+            I manage releases, investigate production issues, and ship fixes to keep the app
+            reliable.
+          </dd>
+          <dt>Open source</dt>
+          <dd>
+            With Dex, I’m exploring hands-free desktop control. With PocketCode, I’m giving Android
+            users a choice of AI models and a private chat history.
+          </dd>
         </dl>
-      </div>
-    </section>
-
-    <section id="experience" class="section container">
-      <div class="section-head reveal">
-        <span class="sec-label mono"><span class="num">( 02 )</span> — Experience</span>
-        <span class="mono muted">2024 — Present</span>
-      </div>
-
-      <div class="xp-list" data-stagger>
-        <article class="xp-row reveal">
-          <div class="xp-head">
-            <span class="xp-num mono">01</span>
-            <span class="xp-rolewrap">
-              <span class="xp-role">Flutter Developer <em>(Trainee)</em></span>
-              <span class="xp-meta mono">Chetu Inc. · Jun 2024 — Feb 2025</span>
-            </span>
-            <span class="xp-co mono">Chetu Inc.</span>
-            <span class="xp-date mono">Jun 2024 — Feb 2025</span>
-          </div>
-          <div class="xp-body">
-            <div class="xp-body-inner">
-              <p class="xp-summary">Designed responsive mobile interfaces with Flutter and BLoC, integrated Firebase and REST APIs, and improved application performance across Android devices.</p>
-              <ul class="bullets">
-                <li>Built responsive mobile interfaces using Flutter widgets and modern UI practices</li>
-                <li>Implemented BLoC state management for a maintainable application architecture</li>
-                <li>Integrated Firebase Authentication and Firestore for real-time data handling</li>
-                <li>Developed REST API integrations connecting mobile apps with backend services</li>
-                <li>Improved application performance and responsiveness across Android devices</li>
-              </ul>
+      </section>
+      <section id="work">
+        <h2><i data-icon="case"></i>Selected work</h2>
+        <article>
+          <div class="art pocket" aria-hidden="true">
+            <div class="phone">
+              <strong
+                ><img
+                  width="29"
+                  height="29"
+                  loading="lazy"
+                  decoding="async"
+                  src="assets/pocketcode.webp"
+                  alt=""
+                />PocketCode</strong
+              >
+              <div class="bubble">How does a local model work?</div>
+              <div class="reply">
+                It runs directly on your device. Your prompts stay on your machine<span> ▍</span>
+              </div>
+              <div class="input">Message <b>↑</b></div>
             </div>
           </div>
-        </article>
-
-        <article class="xp-row reveal">
-          <div class="xp-head">
-            <span class="xp-num mono">02</span>
-            <span class="xp-rolewrap">
-              <span class="xp-role">Senior Technical Support</span>
-              <span class="xp-meta mono">Syniso IT Solution Pvt. · Jun 2025 — Sep 2025</span>
-            </span>
-            <span class="xp-co mono">Syniso IT Solution Pvt.</span>
-            <span class="xp-date mono">Jun 2025 — Sep 2025</span>
+          <div>
+            <label>Flutter · Dart · REST</label>
+            <h3>PocketCode</h3>
+            <em>Your key, your choice of model.</em>
+            <p>
+              I built an Android chat client that streams replies from OpenAI and
+              Anthropic-compatible models. Edit a prompt to try again without losing the thread.
+              Chats stay on your phone, and Android encrypts your keys.
+            </p>
+            <a href="https://github.com/Shubhamf4x/pocketcode">View on GitHub ↗</a>
           </div>
-          <div class="xp-body">
-            <div class="xp-body-inner">
-              <p class="xp-summary">Delivered expert-level technical support to end users and enterprise clients, resolving complex software, hardware and network issues across multiple platforms.</p>
-              <ul class="bullets">
-                <li>Provided technical support for software, hardware and network issues across Windows, macOS and Linux</li>
-                <li>Diagnosed and resolved complex technical problems for enterprise clients</li>
-                <li>Maintained a 95%+ customer satisfaction rating through clear communication and effective troubleshooting</li>
-                <li>Documented solutions and improved issue-resolution workflows</li>
-              </ul>
+        </article>
+        <article>
+          <div class="art dex" aria-hidden="true">
+            <img
+              width="145"
+              height="145"
+              loading="lazy"
+              decoding="async"
+              src="assets/dex-desktop-assistant.webp"
+              alt=""
+            /><strong>Dex is listening…</strong><small>LOCAL MODEL &nbsp; • &nbsp; OFFLINE</small>
+          </div>
+          <div>
+            <label>Python · Local LLM</label>
+            <h3>Dex</h3>
+            <em>A voice assistant that works in airplane mode.</em>
+            <p>
+              I paired speech recognition with a local language model to build a hands-free Windows
+              assistant. You can start a conversation or run a desktop task by voice, with
+              conversations kept on your computer.
+            </p>
+            <a href="https://github.com/Shubhamf4x/dex-desktop-assistant">View on GitHub ↗</a>
+          </div>
+        </article>
+        <article>
+          <div class="art nudgr" aria-hidden="true">
+            <div class="phone">
+              <strong
+                ><img
+                  width="29"
+                  height="29"
+                  loading="lazy"
+                  decoding="async"
+                  src="assets/Nudgr.webp"
+                  alt=""
+                />Nudgr</strong
+              >
+              <h4>Today</h4>
+              <div class="focus">Focus session<br /><b>25:00</b></div>
+              <div class="task">✓ &nbsp; Morning walk</div>
+              <div class="task">○ &nbsp; Plan tomorrow</div>
             </div>
           </div>
-        </article>
-
-        <article class="xp-row reveal">
-          <div class="xp-head">
-            <span class="xp-num mono">03</span>
-            <span class="xp-rolewrap">
-              <span class="xp-role">Web Developer / <em>Website Admin</em></span>
-              <span class="xp-meta mono">Vikassheel Insaan Party · May 2026 — Present</span>
-            </span>
-            <span class="xp-co mono">Vikassheel Insaan Party</span>
-            <span class="xp-date mono">May 2026 — Present</span>
+          <div>
+            <label>Flutter · Provider · Firebase</label>
+            <h3>Nudgr</h3>
+            <em>One place for focus, movement, and meals.</em>
+            <p>
+              I brought task lists, focus sessions, steps, and nutrition into a single app.
+              Firestore syncs tasks and notes across devices. The food diary works offline and stays
+              private on your phone.
+            </p>
+            <a href="https://github.com/Shubhamf4x/Nudgr">View on GitHub ↗</a>
           </div>
-          <div class="xp-body">
-            <div class="xp-body-inner">
-              <p class="xp-summary">Managing and maintaining the organization's official website — implementing updates, improving functionality and ensuring a reliable, user-friendly web experience.</p>
-              <ul class="bullets">
-                <li>Managed the official website, keeping pages, content, forms and functionality up to date</li>
-                <li>Implemented website updates and improvements based on evolving organizational requirements</li>
-                <li>Diagnosed and resolved website issues to maintain reliable performance and usability</li>
-                <li>Managed website content, media and online forms across multiple sections of the platform</li>
-                <li>Improved website responsiveness and user experience across desktop and mobile devices</li>
-              </ul>
+        </article>
+        <article>
+          <div class="art auvia" aria-hidden="true">
+            <div class="receipt">
+              TRAVEL RECEIPT<br />-----------------------<br />Patna → New Delhi<br />Train
+              ticket<br /><br />Total &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ₹1,250<br />-----------------------
             </div>
+            <div class="scan">✧ &nbsp; Auvia <small>Receipt · Travel · ₹1,250</small></div>
+          </div>
+          <div>
+            <label>Flutter · AI Vision</label>
+            <h3>Auvia</h3>
+            <em>From a camera roll to a searchable archive.</em>
+            <p>
+              I built a local-first organizer that uses AI vision to pull details from receipts,
+              screenshots, and documents. A single search spans the collection, and biometric access
+              protects it.
+            </p>
+            <a href="https://github.com/Shubhamf4x/Auvia">View on GitHub ↗</a>
           </div>
         </article>
-      </div>
-
-      <div class="edu">
-        <h3 class="sub-label mono reveal">Education</h3>
-        <div class="edu-rows" data-stagger>
-          <div class="edu-row reveal">
-            <span class="edu-name">Dr. Kedarnath Modi University</span>
-            <span class="edu-deg">B.Tech — Computer Science &amp; Engineering</span>
-            <span class="edu-date mono">Aug 2020 — May 2024</span>
-          </div>
-          <div class="edu-row reveal">
-            <span class="edu-name">M. H. S College</span>
-            <span class="edu-deg">Intermediate</span>
-            <span class="edu-date mono">Aug 2018 — May 2020</span>
-          </div>
-          <div class="edu-row reveal">
-            <span class="edu-name">May Flower School</span>
-            <span class="edu-deg">Secondary Education</span>
-            <span class="edu-date mono">2018</span>
+      </section>
+      <section id="experience">
+        <h2><i data-icon="star"></i>Experience</h2>
+        <dl>
+          <dt>Jan 2026<br />Present</dt>
+          <dd>
+            <strong>Software Developer · Vikassheel Insaan Party</strong>I own the mobile app and
+            website, from feature development to releases and production support.
+          </dd>
+          <dt>Jun 2025<br />Oct 2025</dt>
+          <dd>
+            <strong>Senior Technical Support · Syniso IT Solution Pvt. Ltd.</strong>I maintained
+            95%+ customer satisfaction while resolving enterprise software, hardware, and network
+            issues across Windows, macOS, and Linux.
+          </dd>
+          <dt>Jun 2024<br />Feb 2025</dt>
+          <dd>
+            <strong>Flutter Developer Trainee · Chetu Inc.</strong>I built responsive interfaces for
+            Android, iOS, and the web using Flutter and BLoC, with Firebase and REST APIs powering
+            live updates.
+          </dd>
+        </dl>
+      </section>
+      <section id="me">
+        <h2><i data-icon="smile"></i>Me</h2>
+        <figure>
+          <button class="portrait" title="Flip portrait" aria-pressed="false">
+            <span class="faces"
+              ><span class="front"
+                ><img
+                  width="320"
+                  height="320"
+                  loading="lazy"
+                  decoding="async"
+                  src="assets/profile.png"
+                  alt="Shubham Kumar"
+                />Shubham Kumar · Patna, India</span
+              ><span class="back"
+                ><span><img width="100" height="100" src="assets/avatar.svg" alt="" /></span>Me in
+                pixel art</span
+              ></span
+            >
+          </button>
+        </figure>
+        <p>
+          I’m Shubham, a software developer based in Patna, Bihar. I like working on the details
+          people notice when something goes wrong.
+        </p>
+        <p>
+          Can you finish a task when the connection drops? Where does your conversation go after you
+          close the app? Those questions shaped Dex, PocketCode, and the way I decide what belongs
+          on a device.
+        </p>
+        <p>
+          I studied Computer Science and Engineering at Dr. Kedarnath Modi University, graduating
+          with a B.Tech in 2024. I started in Flutter development and spent time in technical
+          support before taking on my current role.
+        </p>
+        <p>
+          Today I bring both sides of that experience to every release. I build features and stay
+          close to the people using them.
+        </p>
+      </section>
+      <div class="reel">
+        <div class="reel-label">My projects in pixels</div>
+        <div class="strip">
+          <div class="canister" aria-hidden="true"></div>
+          <div class="film">
+            <button aria-label="PocketCode"><canvas width="48" height="36"></canvas></button>
+            <button aria-label="Dex"><canvas width="48" height="36"></canvas></button>
+            <button aria-label="Nudgr"><canvas width="48" height="36"></canvas></button>
+            <button aria-label="Auvia"><canvas width="48" height="36"></canvas></button>
           </div>
         </div>
+        <div class="print" hidden></div>
+        <div class="reel-note" aria-live="polite">Hover or tap a frame to explore a project</div>
       </div>
-    </section>
-
-    <div class="marquee" aria-hidden="true">
-      <div class="marquee-skew">
-        <div class="marquee-track">
-          <div class="marquee-group">
-            <span>Flutter</span><i>✦</i><span>Firebase</span><i>✦</i><span>Dart</span><i>✦</i><span>BLoC</span><i>✦</i><span>REST APIs</span><i>✦</i><span>Offline-First</span><i>✦</i><span>Python</span><i>✦</i><span>SQL</span><i>✦</i>
-          </div>
-          <div class="marquee-group">
-            <span>Flutter</span><i>✦</i><span>Firebase</span><i>✦</i><span>Dart</span><i>✦</i><span>BLoC</span><i>✦</i><span>REST APIs</span><i>✦</i><span>Offline-First</span><i>✦</i><span>Python</span><i>✦</i><span>SQL</span><i>✦</i>
-          </div>
+      <footer>
+        <div>
+          <small>Made with</small>HTML, CSS, JavaScript<br />and a little
+          <span class="heart" aria-label="love">♥</span>
         </div>
-      </div>
+        <div><small>Made in</small>Patna, Bihar<br />India · <time class="ist"></time></div>
+        <div>
+          <small>Find me</small
+          ><a href="https://github.com/Shubhamf4x" target="_blank" rel="noopener">GitHub ↗</a> ·
+          <a href="mailto:sk9835304@gmail.com">Email</a><br /><a
+            href="Shubham-Kumar-Resume.pdf"
+            target="_blank"
+            rel="noopener"
+            >Resume</a
+          >
+          · <a href="#top">Back to top ↑</a>
+        </div>
+      </footer>
+    </main>
+    <button id="music" aria-pressed="false">
+      <span><small>Mellow jazz</small><span id="play">Play</span></span
+      ><i data-icon="record"></i>
+    </button>
+    <div class="garden">
+      <button class="water-all" type="button">Water the garden</button>
+      <canvas aria-label="Move over the plants or tap to water them"></canvas>
+      <span role="status" class="bloom"></span>
     </div>
-
-    <section id="work" class="section container">
-      <div class="section-head reveal">
-        <span class="sec-label mono"><span class="num">( 03 )</span> — Selected Work</span>
-        <span class="mono muted">5 Projects</span>
-      </div>
-
-      <div class="work-list" data-stagger>
-        <a class="work-row reveal" data-grad="g1" href="https://github.com/Shubhamf4x" target="_blank" rel="noopener">
-          <span class="work-num mono">( 01 )</span>
-          <span class="work-main">
-            <span class="work-title">Nudgr</span>
-            <span class="work-desc">Local-first productivity hub — tasks, notes, Pomodoro, step tracking &amp; world clock with private Firebase sync and offline Bluetooth LE messaging.</span>
-          </span>
-          <span class="work-tags mono">Flutter · Firebase · Bluetooth LE · Provider</span>
-          <span class="work-arrow" aria-hidden="true">↗</span>
-        </a>
-
-        <a class="work-row reveal" data-grad="g2" href="https://github.com/Shubhamf4x" target="_blank" rel="noopener">
-          <span class="work-num mono">( 02 )</span>
-          <span class="work-main">
-            <span class="work-title">Auvia</span>
-            <span class="work-desc">AI-powered organizer for notes, documents &amp; reminders — vision-based document analysis, global search, biometric lock and encrypted local storage.</span>
-          </span>
-          <span class="work-tags mono">Flutter · AI / Vision API · Android</span>
-          <span class="work-arrow" aria-hidden="true">↗</span>
-        </a>
-
-        <a class="work-row reveal" data-grad="g4" href="https://github.com/Shubhamf4x/pocketcode" target="_blank" rel="noopener">
-          <span class="work-num mono">( 03 )</span>
-          <span class="work-main">
-            <span class="work-title">PocketCode</span>
-            <span class="work-desc">Universal AI chat client for any OpenAI or Anthropic compatible provider — real-time token streaming, multimodal attachments and encrypted on-device storage.</span>
-          </span>
-          <span class="work-tags mono">Flutter · AI APIs · SSE Streaming</span>
-          <span class="work-arrow" aria-hidden="true">↗</span>
-        </a>
-
-        <a class="work-row reveal" data-grad="g1" href="https://github.com/Shubhamf4x" target="_blank" rel="noopener">
-          <span class="work-num mono">( 04 )</span>
-          <span class="work-main">
-            <span class="work-title">Chatsy</span>
-            <span class="work-desc">Real-time messaging with Firebase Authentication, instant Firestore sync, image &amp; file sharing and a smooth, responsive chat UI.</span>
-          </span>
-          <span class="work-tags mono">Flutter · Firebase · Firestore</span>
-          <span class="work-arrow" aria-hidden="true">↗</span>
-        </a>
-
-        <a class="work-row reveal" data-grad="g2" href="https://github.com/Shubhamf4x" target="_blank" rel="noopener">
-          <span class="work-num mono">( 05 )</span>
-          <span class="work-main">
-            <span class="work-title">Recruitment Management System</span>
-            <span class="work-desc">Hiring dashboard to manage candidate data and application status, with visual progress tracking across active, selected and rejected candidates.</span>
-          </span>
-          <span class="work-tags mono">Flutter · Firebase · Charts</span>
-          <span class="work-arrow" aria-hidden="true">↗</span>
-        </a>
-      </div>
-    </section>
-
-    <section id="skills" class="section container">
-      <div class="section-head reveal">
-        <span class="sec-label mono"><span class="num">( 04 )</span> — Skills</span>
-        <span class="mono muted">Toolkit</span>
-      </div>
-      <dl class="skills" data-stagger>
-        <div class="skill-row reveal"><dt class="mono">Frameworks</dt><dd>Flutter · Firebase · BLoC · REST APIs</dd></div>
-        <div class="skill-row reveal"><dt class="mono">Languages</dt><dd>Python · Dart · SQL</dd></div>
-        <div class="skill-row reveal"><dt class="mono">Databases</dt><dd>MySQL · SQLite · Firebase Firestore</dd></div>
-        <div class="skill-row reveal"><dt class="mono">Version Control</dt><dd>Git · GitHub</dd></div>
-        <div class="skill-row reveal"><dt class="mono">Strengths</dt><dd>API Integration · UI Design · Technical Support</dd></div>
-      </dl>
-    </section>
-
-    <section id="contact" class="section container">
-      <div class="section-head reveal">
-        <span class="sec-label mono"><span class="num">( 05 )</span> — Contact</span>
-        <span class="mono muted">Let's talk</span>
-      </div>
-      <h2 class="contact-title reveal">Have an idea in mind?<br /><em>Let's build it together.</em></h2>
-      <a class="contact-mail reveal" href="mailto:sk9835304@gmail.com">sk9835304@gmail.com <span aria-hidden="true">↗</span></a>
-      <div class="contact-grid" data-stagger>
-        <div class="reveal" data-tilt><span class="mono muted">Phone</span><a href="tel:+919065893491">+91 90658 93491</a></div>
-        <div class="reveal" data-tilt><span class="mono muted">GitHub</span><a href="https://github.com/Shubhamf4x" target="_blank" rel="noopener">github.com/Shubhamf4x</a></div>
-        <div class="reveal" data-tilt><span class="mono muted">Location</span><span>Patna, Bihar — 800011</span></div>
-      </div>
-    </section>
-  </main>
-
-  <footer class="site-footer container mono">
-    <span>© <span id="year">2026</span> Shubham Kumar</span>
-    <span class="muted">Local time — <span id="clock" class="time">--:--:--</span> IST</span>
-    <a href="#top" class="totop magnetic">Back to top ↑</a>
-  </footer>
-
-  <div class="work-preview" aria-hidden="true">
-    <div class="wp-inner">
-      <span class="wp-num mono"></span>
-      <span class="wp-name"></span>
-    </div>
-  </div>
-
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
-  <script src="https://unpkg.com/lenis@1.1.14/dist/lenis.min.js"></script>
-  <script src="script.js?v=3"></script>
-</body>
+  </body>
 </html>
